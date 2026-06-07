@@ -338,14 +338,14 @@
 </script>
 
 <svelte:head>
-  <title>Mek eksamen øving</title>
+  <title>Mek eksamen practice</title>
 </svelte:head>
 
 <main class="page">
   <section class="hero">
     <div>
-      <p class="eyebrow">Mek eksamen øving</p>
-      <h1>Eksam øving</h1>
+      <p class="eyebrow">Mek eksamen practice</p>
+      <h1>Eksam practice</h1>
     </div>
 
     <div class="stats-grid">
